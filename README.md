@@ -119,6 +119,10 @@ Decisão Aprovada
 | Caso 1 | Tarifa padrão, voo no dia seguinte e ausência de responsabilidade da companhia | Reembolso integral bloqueado |
 | Caso 2 | Cancelamento realizado pela companhia aérea | Reembolso integral aprovado |
 
+<p align="center">
+  <img src="https://github.com/rodfloripa/Projeto111/blob/main/fig1.png">
+</p>
+
 <p align="justify">O primeiro cenário demonstra a capacidade do Z3 de identificar uma solicitação incompatível com as regras de negócio. O segundo demonstra que o motor permite uma decisão quando a condição de responsabilidade da companhia aérea é satisfeita.</p>
 
 ## 7. Tecnologias Utilizadas
